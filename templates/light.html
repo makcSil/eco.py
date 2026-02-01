@@ -1,0 +1,34 @@
+{% extends "index.html" %} {% block content %}
+<div class="container">
+    <h2>Выбери освещение:</h2>
+    <ul class="list">
+        <li class="list__item">
+            <a href="{{ size + '/3' }}">
+                <img class="item__img" src="../static/img/light.svg">
+                <span>2-4 лампочки</span>
+            </a>
+        </li>
+
+        <li class="list__item">
+            <a href="{{ size + '/4' }}">
+                <img class="item__img" src="../static/img/light.svg">
+                <span>4-6 лампочек</span>
+            </a>
+        </li>
+
+        <li class="list__item">
+            <a href="{{ size + '/8' }}">
+                <img class="item__img" src="../static/img/light.svg">
+                <span>8 и более</span>
+            </a>
+        </li>
+
+        <li class="list__item">
+            <a href="{{ size + '/1' }}"> 
+                <img class="item__img" src="../static/img/light_eco.svg" alt="eco light">
+                <span>Наша экологичная сборка</span>
+            </a>
+        </li>
+    </ul>
+</div>
+{% endblock %}

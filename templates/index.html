@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Jinja пример</title>
+</head>
+<body>
+    <h1>Привет я страница с jinja</h1>
+    <form method="post">
+        <label>
+            Введи имя:
+            <input type="text" name="user_name">
+        </label>
+        <button type="submit">Отправить</button>
+    </form>
+    <hr>
+
+    {% if user_name %}
+        {% if user_name == "Daniel" %}
+            <p>Привет, создатель</p>
+            <p>Твое имя: {{ user_name }}</p>
+            <p>Твое хобби: программирование</p>
+            <h2>Удачи!</h2>
+        {% else %}
+            <p>Привет {{ user_name }}. Я тебя не знаю</p>
+        {% endif %}
+    {% endif %}
+</body>
+</html>
